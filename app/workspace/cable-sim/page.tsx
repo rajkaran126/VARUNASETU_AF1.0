@@ -1,11 +1,5 @@
-import type { Metadata } from 'next';
-import CableBreakSim from '@/components/workspace/CableBreakSim';
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: 'Resilience Theatre — VARUNASETU',
-  description: 'Resilience Theatre: AI-Powered Submarine Cable Failure Detection, Rerouting & ROV Repair.',
-};
-
-export default function CableSimPage() {
-  return <CableBreakSim />;
+export default function Page() {
+  redirect("/workspace/resilience-theatre");
 }

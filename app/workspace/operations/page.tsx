@@ -456,7 +456,7 @@ export default function NetworkOperationsPage() {
           </div>
 
           <Link
-            href="/workspace/digital-twin"
+            href="/workspace/resilience-theatre"
             className="px-2.5 py-1 rounded bg-[#C87954] text-white font-mono text-[10px] font-bold whitespace-nowrap hover:bg-[#B36845] transition-colors"
           >
             Inspect 3D Twin & ROV →

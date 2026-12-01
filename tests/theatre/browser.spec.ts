@@ -175,11 +175,11 @@ test("surface waves move independently of a paused scenario and respect reduced 
 
 test("second workspace link opens a viewport-filling simulation",async({page})=>{
   await page.goto(base+"/workspace",{waitUntil:"domcontentloaded"});
-  const simulation=page.locator('nav a[href="/workspace/digital-twin"]');
+  const simulation=page.locator('nav a[href="/workspace/resilience-theatre"]');
   await expect(simulation).toHaveCount(1);
   await expect(simulation.locator('xpath=preceding-sibling::a')).toHaveCount(1);
   await simulation.click();
-  await expect(page).toHaveURL(/\/workspace\/digital-twin$/);
+  await expect(page).toHaveURL(/\/workspace\/resilience-theatre$/);
   const shell=page.locator('.theatre');
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
     await page.setViewportSize(viewport);
@@ -191,4 +191,12 @@ test("second workspace link opens a viewport-filling simulation",async({page})=>
   }
   await page.getByRole('link',{name:'Workspace'}).click();
   await expect(page).toHaveURL(/\/workspace$/);
+});
+
+test("old simulation bookmarks open Pelagic Passage", async ({request}) => {
+  for (const path of ["cable-sim", "digital-twin"]) {
+    const response = await request.get(base + "/workspace/" + path);
+    expect(response.url()).toBe(base + "/workspace/resilience-theatre");
+    expect(await response.text()).toContain("Pelagic Passage");
+  }
 });

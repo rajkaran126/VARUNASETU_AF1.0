@@ -29,7 +29,7 @@ export function IncidentResponsePipeline() {
       step: 2,
       name: 'Section 02 // Resilience Theatre',
       subtitle: 'Daylight Seabed & ROV Splice',
-      href: '/workspace/digital-twin',
+      href: '/workspace/resilience-theatre',
       icon: '',
     },
     {

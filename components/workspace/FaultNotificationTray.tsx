@@ -126,7 +126,7 @@ export function FaultNotificationTray({ onClose }: FaultNotificationTrayProps) {
           </p>
           <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
             <Link
-              href="/workspace/digital-twin"
+              href="/workspace/resilience-theatre"
               onClick={() => onClose && onClose()}
               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-mono text-[10px] font-bold transition-all"
             >
@@ -269,7 +269,7 @@ export function FaultNotificationTray({ onClose }: FaultNotificationTrayProps) {
                       <span>Approved Canonical Fault</span>
                     </span>
                     <Link
-                      href="/workspace/digital-twin"
+                      href="/workspace/resilience-theatre"
                       onClick={() => onClose && onClose()}
                       className="font-mono text-[10px] text-emerald-800 font-bold hover:underline flex items-center gap-1"
                     >

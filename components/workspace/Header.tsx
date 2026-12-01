@@ -236,7 +236,7 @@ export function Header() {
               </Link>
               <span className="text-emerald-600">·</span>
               <Link
-                href="/workspace/digital-twin"
+                href="/workspace/resilience-theatre"
                 className="text-white underline hover:text-emerald-200 font-mono text-[11px]"
               >
                 View Digital Twin

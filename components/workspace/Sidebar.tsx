@@ -37,7 +37,7 @@ export function Sidebar() {
     {
       id: 'digital-twin',
       name: 'Resilience Theatre',
-      path: '/workspace/digital-twin',
+      path: '/workspace/resilience-theatre',
       badge: 'THEATRE',
       icon: (active) => (
         <svg className={`w-5 h-5 transition-colors ${active ? 'text-[#C87954]' : 'text-[#6D6E66]'}`} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">

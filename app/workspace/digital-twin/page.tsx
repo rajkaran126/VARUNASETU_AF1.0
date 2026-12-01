@@ -1,1 +1,5 @@
-export { default } from "../resilience-theatre/page";
+import { redirect } from "next/navigation";
+
+export default function Page() {
+  redirect("/workspace/resilience-theatre");
+}
